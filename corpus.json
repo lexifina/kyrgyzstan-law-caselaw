@@ -1,0 +1,11 @@
+{
+  "path": "kyrgyzstan/national/caselaw",
+  "name": "Kyrgyzstan: case law",
+  "language": "ru",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "kg/national/caselaw",
+  "coverage": "989 acts of the Constitutional Court (and Constitutional Chamber), one file and one commit each, dated the day of the act",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

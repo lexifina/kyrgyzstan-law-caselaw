@@ -1,0 +1,1 @@
+Built by Lexifina's kgcaselaw scripts: fetch.py lists the «Акты» categories of constsot.kg through its public WordPress REST API (wp-json/wp/v2/posts), downloads each act's PDF and keeps its text layer (pdftotext); build.py writes one file and one commit per act in date order and leaves out protected matters.
